@@ -1,1 +1,124 @@
-まつかわ
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>まつかわの自己紹介</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Hiragino Kaku Gothic ProN", sans-serif;
+      background: linear-gradient(to bottom, #ffeef5, #e0f7fa);
+      color: #333;
+      text-align: center;
+    }
+
+    header {
+      background-color: rgba(255, 182, 193, 0.6);
+      padding: 40px 20px;
+      border-bottom: 3px solid #f8bbd0;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    .container {
+      padding: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      padding: 20px;
+      margin: 20px auto;
+      width: 80%;
+      max-width: 500px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 10px;
+      font-size: 0.9em;
+      color: #777;
+    }
+
+    .sakura {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .petal {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: pink;
+      border-radius: 50%;
+      animation: fall 8s linear infinite;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(-10px);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(100vh);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>まつかわの自己紹介ページ</h1>
+  <p>〜 春のやさしい雰囲気で 〜</p>
+</header>
+
+<div class="container">
+  <div class="card">
+    <h2>名前</h2>
+    <p>まつかわ</p>
+  </div>
+
+  <div class="card">
+    <h2>好きなこと</h2>
+    <p>（ここに好きなことを書いてね）</p>
+  </div>
+
+  <div class="card">
+    <h2>趣味</h2>
+    <p>（ここに趣味を書いてね）</p>
+  </div>
+
+  <div class="card">
+    <h2>ひとこと</h2>
+    <p>春が好きです！</p>
+  </div>
+</div>
+
+<div class="sakura">
+  <script>
+    for (let i = 0; i < 30; i++) {
+      let petal = document.createElement("div");
+      petal.className = "petal";
+      petal.style.left = Math.random() * 100 + "vw";
+      petal.style.animationDuration = (5 + Math.random() * 5) + "s";
+      document.querySelector(".sakura").appendChild(petal);
+    }
+  </script>
+</div>
+
+<footer>
+  © 2026 まつかわ
+</footer>
+
+</body>
+</html>
